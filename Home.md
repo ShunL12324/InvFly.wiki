@@ -1,5 +1,3 @@
-Welcome to the InvFly wiki!
-
 ## What is Invfly/什么是Invfly
 **Invfly** can be used to sync players' data between several SpongeForge servers, and also offer an API that developers can register any data they want to sync  
 **Invfly** 提供了一种SpongeForge端的跨服背包同步功能，并提供了一个API使得开发者可以注册任何需要同步的数据而无需编写他们自己的数据库
